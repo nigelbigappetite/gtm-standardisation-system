@@ -1,0 +1,506 @@
+{
+  "generated_at": "2025-11-02T06:22:06.207Z",
+  "total_events": 45,
+  "events_with_ga4": 45,
+  "events_with_meta": 45,
+  "total_parameters": 49,
+  "events": [
+    {
+      "name": "page_view_home",
+      "description": "Homepage viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "form_submit 🆕",
+      "description": "User submits the pop-up lead form",
+      "ga4": "generate_lead",
+      "meta": "Lead",
+      "parameters": [
+        "form_id",
+        "form_name",
+        "page_location",
+        "email"
+      ]
+    },
+    {
+      "name": "subscribe_click",
+      "description": "Click subscribe/join",
+      "ga4": "generate_lead",
+      "meta": "Lead",
+      "parameters": [
+        "button_text",
+        "page_location"
+      ]
+    },
+    {
+      "name": "page_view_menu",
+      "description": "Menu page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_find_us",
+      "description": "Find us page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_allergens",
+      "description": "Allergens page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_wingpedia",
+      "description": "Wingpedia hub viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_shop_merch",
+      "description": "Shop merch page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_earn_with_us",
+      "description": "Earn with us page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_wings_at_work",
+      "description": "Wings at work page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_student_perks",
+      "description": "Student perks page viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "page_view_privacy",
+      "description": "Privacy policy viewed",
+      "ga4": "page_view",
+      "meta": "PageView",
+      "parameters": [
+        "page_title",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "menu_click",
+      "description": "User clicks 'View menu' CTA",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "find_shack_click",
+      "description": "Clicks 'Find your shack' CTA",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "chat_with_us_click",
+      "description": "Clicks 'Chat with us' link/button",
+      "ga4": "cta_click",
+      "meta": "Contact",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "find_us_click",
+      "description": "Clicks 'Find us' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "earn_with_us_click",
+      "description": "Clicks 'Earn with us' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "wings_at_work_click",
+      "description": "Clicks 'Wings at work' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "student_perks_click",
+      "description": "Clicks 'Student perks' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "allergens_click",
+      "description": "Clicks 'Allergens' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "wingpedia_click",
+      "description": "Clicks 'Read Wingpedia' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "shop_merch_click",
+      "description": "Clicks 'Shop merch' link",
+      "ga4": "cta_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "button_text",
+        "page_url",
+        "cta_position"
+      ]
+    },
+    {
+      "name": "app_download_click_apple",
+      "description": "Clicks Apple store badge",
+      "ga4": "app_store_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "store",
+        "page_url"
+      ]
+    },
+    {
+      "name": "app_download_click_google",
+      "description": "Clicks Google store badge",
+      "ga4": "app_store_click",
+      "meta": "ViewContent",
+      "parameters": [
+        "store",
+        "page_url"
+      ]
+    },
+    {
+      "name": "popup_open",
+      "description": "Get Free Wings popup opens",
+      "ga4": "view_promotion",
+      "meta": "ViewContent",
+      "parameters": [
+        "popup_id",
+        "popup_title",
+        "trigger_source"
+      ]
+    },
+    {
+      "name": "popup_submit",
+      "description": "User submits the 'Get 6 free wings' popup form",
+      "ga4": "form_submit",
+      "meta": "Lead",
+      "parameters": [
+        "name",
+        "email",
+        "postcode",
+        "button_text"
+      ]
+    },
+    {
+      "name": "popup_close",
+      "description": "User closes the popup without submitting",
+      "ga4": "dismiss_promotion",
+      "meta": "ClosePopup",
+      "parameters": [
+        "popup_id",
+        "popup_title"
+      ]
+    },
+    {
+      "name": "open_live_chat",
+      "description": "User opens chat widget",
+      "ga4": "view_search_results",
+      "meta": "Contact",
+      "parameters": [
+        "widget_name",
+        "page_url"
+      ]
+    },
+    {
+      "name": "chat_message_sent",
+      "description": "User sends a message via live chat",
+      "ga4": "generate_lead",
+      "meta": "Contact",
+      "parameters": [
+        "widget_name",
+        "message_length"
+      ]
+    },
+    {
+      "name": "view_item",
+      "description": "User views a specific product or flavour",
+      "ga4": "view_item",
+      "meta": "ViewContent",
+      "parameters": [
+        "item_id",
+        "item_name",
+        "category",
+        "price",
+        "currency"
+      ]
+    },
+    {
+      "name": "add_to_cart",
+      "description": "User adds item(s) to cart",
+      "ga4": "add_to_cart",
+      "meta": "AddToCart",
+      "parameters": [
+        "items"
+      ]
+    },
+    {
+      "name": "remove_from_cart",
+      "description": "User removes an item from the cart",
+      "ga4": "remove_from_cart",
+      "meta": "RemoveFromCart",
+      "parameters": [
+        "item_id",
+        "item_name",
+        "quantity",
+        "price"
+      ]
+    },
+    {
+      "name": "product_customisation",
+      "description": "User customises a product (add-ons, options, quantity change)",
+      "ga4": "select_item",
+      "meta": "CustomizeProduct",
+      "parameters": [
+        "item_id",
+        "item_name",
+        "customisations",
+        "quantity",
+        "price",
+        "flavour"
+      ]
+    },
+    {
+      "name": "begin_checkout",
+      "description": "User starts checkout",
+      "ga4": "begin_checkout",
+      "meta": "InitiateCheckout",
+      "parameters": [
+        "items",
+        "cart_value",
+        "currency",
+        "item_count"
+      ]
+    },
+    {
+      "name": "add_shipping_info",
+      "description": "User enters shipping or delivery details",
+      "ga4": "add_shipping_info",
+      "meta": "AddShippingInfo",
+      "parameters": [
+        "delivery_method",
+        "delivery_fee",
+        "postcode"
+      ]
+    },
+    {
+      "name": "add_payment_info",
+      "description": "User enters payment details",
+      "ga4": "add_payment_info",
+      "meta": "AddPaymentInfo",
+      "parameters": [
+        "payment_method"
+      ]
+    },
+    {
+      "name": "purchase",
+      "description": "Completed order",
+      "ga4": "purchase",
+      "meta": "Purchase",
+      "parameters": [
+        "transaction_id",
+        "value",
+        "currency",
+        "items",
+        "delivery_method",
+        "tax",
+        "discounts"
+      ]
+    },
+    {
+      "name": "refund",
+      "description": "Refund processed for an order",
+      "ga4": "refund",
+      "meta": "Refund",
+      "parameters": [
+        "transaction_id",
+        "value",
+        "currency",
+        "items"
+      ]
+    },
+    {
+      "name": "session_start",
+      "description": "New browsing session begins",
+      "ga4": "session_start",
+      "meta": "PageView",
+      "parameters": [
+        "session_id",
+        "page_url",
+        "referrer"
+      ]
+    },
+    {
+      "name": "utm_source_detected",
+      "description": "UTM parameters detected and normalised",
+      "ga4": "view_item_list",
+      "meta": "ViewContent",
+      "parameters": [
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_term",
+        "utm_content"
+      ]
+    },
+    {
+      "name": "scroll_depth",
+      "description": "User scrolls past a threshold",
+      "ga4": "scroll",
+      "meta": "ViewContent",
+      "parameters": [
+        "percent_scrolled",
+        "page_url"
+      ]
+    },
+    {
+      "name": "time_on_page",
+      "description": "User stays on page for given duration buckets",
+      "ga4": "user_engagement",
+      "meta": "ViewContent",
+      "parameters": [
+        "time_bucket",
+        "page_url"
+      ]
+    },
+    {
+      "name": "link_click",
+      "description": "Outbound link click (socials, delivery apps)",
+      "ga4": "click",
+      "meta": "ViewContent",
+      "parameters": [
+        "link_text",
+        "destination_url"
+      ]
+    },
+    {
+      "name": "data_sync_success",
+      "description": "Successful Supabase sync confirmation",
+      "ga4": "generate_lead",
+      "meta": "ViewContent",
+      "parameters": [
+        "event_name",
+        "status"
+      ]
+    },
+    {
+      "name": "error_event",
+      "description": "Client-side error occurred (tracking, form, API)",
+      "ga4": "exception",
+      "meta": "Error",
+      "parameters": [
+        "error_type",
+        "message",
+        "page_url"
+      ]
+    }
+  ]
+}

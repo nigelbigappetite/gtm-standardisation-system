@@ -1,0 +1,27 @@
+{
+  "name": "big-appetite-gtm-standardisation",
+  "version": "1.0.0",
+  "description": "GTM Standardisation System for Big Appetite Co. - Auto-generates GTM config, Supabase schema, and frontend tracking code from event dictionary",
+  "main": "automation/generateSystem.js",
+  "scripts": {
+    "generate": "node automation/generateSystem.js",
+    "generate:legacy": "node automation/parseDictionary.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "gtm",
+    "google-tag-manager",
+    "analytics",
+    "tracking",
+    "supabase",
+    "event-tracking"
+  ],
+  "author": "Big Appetite Co.",
+  "license": "MIT",
+  "dependencies": {
+    "papaparse": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

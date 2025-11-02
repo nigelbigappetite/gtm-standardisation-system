@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Supabase
+.supabase/
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs (if any)
+dist/
+build/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Archive files (keep the source, ignore extracted)
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Generated files (optional - uncomment if you want to exclude these)
+# Note: Commented out so generated files are tracked
+# gtm/config.json
+# supabase/migrations/
+# supabase/functions/
+# frontend/dataLayerTemplates.js
+# GENERATION_SUMMARY.json
+

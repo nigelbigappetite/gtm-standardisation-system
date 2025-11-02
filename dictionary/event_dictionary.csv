@@ -1,0 +1,911 @@
+Event Name (Standardised),Description,GA4 Equivalent,Meta Equivalent,Slerp Equivalent (if any),Parameters (Standardised),Parameter Mapping (per platform),Notes / Context
+page_view_home,Homepage viewed,page_view,PageView,home:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_home"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on initial load and SPA route change.
+form_submit 🆕,User submits the pop-up lead form,generate_lead,Lead,–,"form_id, form_name, page_location, email",GA4: generate_lead / Meta: Lead,Used for lead-gen conversions
+subscribe_click,Click subscribe/join,generate_lead,Lead,–,"button_text, page_location",GA4: page_location,CRM trigger
+page_view_menu,Menu page viewed,page_view,PageView,menu:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_menu"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_find_us,Find us page viewed,page_view,PageView,find:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_find_us"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_allergens,Allergens page viewed,page_view,PageView,allergens:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_allergens"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_wingpedia,Wingpedia hub viewed,page_view,PageView,wingpedia:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_wingpedia"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_shop_merch,Shop merch page viewed,page_view,PageView,shop:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_shop_merch"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_earn_with_us,Earn with us page viewed,page_view,PageView,earn:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_earn_with_us"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_wings_at_work,Wings at work page viewed,page_view,PageView,waw:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_wings_at_work"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_student_perks,Student perks page viewed,page_view,PageView,student:view,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_student_perks"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+page_view_privacy,Privacy policy viewed,page_view,PageView,legal:privacy,"page_title, page_url, referrer","{
+  ""GA4"": {
+  ""page_title"": ""{{DLV - page_title}}"",
+  ""page_location"": ""{{DLV - page_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - page_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""page_view_privacy"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""title"": ""{{DLV - page_title}}"",
+  ""url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire on SPA route change as well.
+menu_click,User clicks 'View menu' CTA,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""menu_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""View menu"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+find_shack_click,Clicks 'Find your shack' CTA,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""find_shack_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Find your shack"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+chat_with_us_click,Clicks 'Chat with us' link/button,cta_click,Contact,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""chat_with_us_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Chat with us"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+find_us_click,Clicks 'Find us' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""find_us_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Find us"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+earn_with_us_click,Clicks 'Earn with us' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""earn_with_us_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Earn with us"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+wings_at_work_click,Clicks 'Wings at work' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""wings_at_work_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Wings at work"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+student_perks_click,Clicks 'Student perks' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""student_perks_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Student perks"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+allergens_click,Clicks 'Allergens' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""allergens_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Allergens"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+wingpedia_click,Clicks 'Read Wingpedia' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""wingpedia_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Read wingpedia"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+shop_merch_click,Clicks 'Shop merch' link,cta_click,ViewContent,,"button_text, page_url, cta_position","{
+  ""GA4"": {
+  ""button_text"": ""{{DLV - button_text}}"",
+  ""page_location"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - button_text}}"",
+  ""custom_param_page_url"": ""{{DLV - page_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""shop_merch_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""button_text"": ""Shop merch"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""cta_position"": ""{{DLV - cta_position}}""
+  }
+  }
+ }",
+app_download_click_apple,Clicks Apple store badge,app_store_click,ViewContent,,"store, page_url","{
+  ""GA4"": {
+  ""link_url"": ""{{DLV - page_url}}"",
+  ""app_store"": ""apple""
+  },
+  ""Meta"": {
+  ""content_name"": ""App Download"",
+  ""custom_param_store"": ""apple""
+  },
+  ""Supabase"": {
+  ""event_name"": ""app_download_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""store"": ""apple"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }",Use to optimise app acquisition.
+app_download_click_google,Clicks Google store badge,app_store_click,ViewContent,,"store, page_url","{
+  ""GA4"": {
+  ""link_url"": ""{{DLV - page_url}}"",
+  ""app_store"": ""google""
+  },
+  ""Meta"": {
+  ""content_name"": ""App Download"",
+  ""custom_param_store"": ""google""
+  },
+  ""Supabase"": {
+  ""event_name"": ""app_download_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""store"": ""google"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }",Use to optimise app acquisition.
+popup_open,Get Free Wings popup opens,view_promotion,ViewContent,,"popup_id, popup_title, trigger_source","{
+  ""GA4"": {
+  ""promotion_id"": ""{{DLV - popup_id}}"",
+  ""promotion_name"": ""{{DLV - popup_title}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - popup_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""popup_open"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""popup_id"": ""{{DLV - popup_id}}"",
+  ""popup_title"": ""{{DLV - popup_title}}"",
+  ""trigger_source"": ""{{DLV - trigger_source}}""
+  }
+  }
+ }",Popup title should be 'Get 6 free wings'.
+popup_submit,User submits the 'Get 6 free wings' popup form,form_submit,Lead,,"name, email, postcode, button_text","{
+  ""GA4"": {
+  ""form_id"": ""popup_free_wings"",
+  ""form_name"": ""Get 6 free wings"",
+  ""user_email"": ""{{DLV - email}}""
+  },
+  ""Meta"": {
+  ""lead_type"": ""popup_free_wings"",
+  ""custom_param_button_text"": ""{{DLV - button_text}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""popup_submit"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""name"": ""{{DLV - name}}"",
+  ""email"": ""{{DLV - email}}"",
+  ""postcode"": ""{{DLV - postcode}}"",
+  ""button_text"": ""Get free wings""
+  }
+  }
+ }",Ensure button_text is 'Get free wings'.
+popup_close,User closes the popup without submitting,dismiss_promotion,ClosePopup,,"popup_id, popup_title","{
+  ""GA4"": {
+  ""promotion_id"": ""{{DLV - popup_id}}"",
+  ""promotion_name"": ""{{DLV - popup_title}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - popup_title}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""popup_close"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""popup_id"": ""{{DLV - popup_id}}"",
+  ""popup_title"": ""{{DLV - popup_title}}""
+  }
+  }
+ }",Useful for measuring popup friction.
+open_live_chat,User opens chat widget,view_search_results,Contact,,"widget_name, page_url","{
+  ""GA4"": {
+  ""search_term"": ""chat_widget_open""
+  },
+  ""Meta"": {
+  ""content_name"": ""Chat Open""
+  },
+  ""Supabase"": {
+  ""event_name"": ""open_live_chat"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""widget_name"": ""{{DLV - widget_name}}"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }",Fire on chat icon click.
+chat_message_sent,User sends a message via live chat,generate_lead,Contact,,"widget_name, message_length","{
+  ""GA4"": {
+  ""form_name"": ""chat_message"",
+  ""value"": ""{{DLV - message_length}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""Chat Message"",
+  ""value"": ""{{DLV - message_length}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""chat_message_sent"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""widget_name"": ""{{DLV - widget_name}}"",
+  ""message_length"": ""{{DLV - message_length}}""
+  }
+  }
+ }",Do not capture message text; length only for privacy.
+view_item,User views a specific product or flavour,view_item,ViewContent,item:view,"item_id, item_name, category, price, currency","{
+  ""GA4"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""item_name"": ""{{DLV - item_name}}"",
+  ""item_category"": ""{{DLV - category}}"",
+  ""price"": ""{{DLV - price}}"",
+  ""currency"": ""GBP""
+  },
+  ""Meta"": {
+  ""content_id"": ""{{DLV - item_id}}"",
+  ""content_name"": ""{{DLV - item_name}}"",
+  ""content_category"": ""{{DLV - category}}"",
+  ""value"": ""{{DLV - price}}"",
+  ""currency"": ""GBP""
+  },
+  ""Supabase"": {
+  ""event_name"": ""view_item"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""item_name"": ""{{DLV - item_name}}"",
+  ""category"": ""{{DLV - category}}"",
+  ""price"": ""{{DLV - price}}""
+  }
+  }
+ }",
+add_to_cart,User adds item(s) to cart,add_to_cart,AddToCart,cart:add_item,items,"{
+  ""GA4"": {
+  ""items"": ""{{DLV - items}}"",
+  ""currency"": ""GBP""
+  },
+  ""Meta"": {
+  ""value"": ""{{DLV - cart_value}}"",
+  ""currency"": ""GBP"",
+  ""contents"": ""{{DLV - items}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""add_to_cart"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""items"": ""{{DLV - items}}""
+  }
+  }
+ }",
+remove_from_cart,User removes an item from the cart,remove_from_cart,RemoveFromCart,cart:remove_item,"item_id, item_name, quantity, price","{
+  ""GA4"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""quantity"": ""{{DLV - quantity}}"",
+  ""price"": ""{{DLV - price}}""
+  },
+  ""Meta"": {
+  ""content_id"": ""{{DLV - item_id}}"",
+  ""contents"": ""[{\""id\"":\""{{DLV - item_id}}\"",\""quantity\"":{{DLV - quantity}}}]""
+  },
+  ""Supabase"": {
+  ""event_name"": ""remove_from_cart"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""item_name"": ""{{DLV - item_name}}"",
+  ""quantity"": ""{{DLV - quantity}}"",
+  ""price"": ""{{DLV - price}}""
+  }
+  }
+ }",
+product_customisation,"User customises a product (add-ons, options, quantity change)",select_item,CustomizeProduct,cart:update,"item_id, item_name, customisations, quantity, price, flavour","{
+  ""GA4"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""item_variant"": ""{{DLV - flavour}}"",
+  ""price"": ""{{DLV - price}}""
+  },
+  ""Meta"": {
+  ""content_id"": ""{{DLV - item_id}}"",
+  ""variant"": ""{{DLV - flavour}}"",
+  ""value"": ""{{DLV - price}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""product_customisation"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""item_id"": ""{{DLV - item_id}}"",
+  ""item_name"": ""{{DLV - item_name}}"",
+  ""customisations"": ""{{DLV - customisations}}"",
+  ""quantity"": ""{{DLV - quantity}}"",
+  ""price"": ""{{DLV - price}}"",
+  ""flavour"": ""{{DLV - flavour}}""
+  }
+  }
+ }",Use array for 'customisations'.
+begin_checkout,User starts checkout,begin_checkout,InitiateCheckout,checkout:start,"items, cart_value, currency, item_count","{
+  ""GA4"": {
+  ""value"": ""{{DLV - cart_value}}"",
+  ""currency"": ""GBP"",
+  ""items"": ""{{DLV - items}}""
+  },
+  ""Meta"": {
+  ""value"": ""{{DLV - cart_value}}"",
+  ""currency"": ""GBP"",
+  ""contents"": ""{{DLV - items}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""begin_checkout"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""items"": ""{{DLV - items}}"",
+  ""cart_value"": ""{{DLV - cart_value}}"",
+  ""item_count"": ""{{DLV - item_count}}""
+  }
+  }
+ }",
+add_shipping_info,User enters shipping or delivery details,add_shipping_info,AddShippingInfo,checkout:shipping,"delivery_method, delivery_fee, postcode","{
+  ""GA4"": {
+  ""shipping_tier"": ""{{DLV - delivery_method}}"",
+  ""value"": ""{{DLV - delivery_fee}}"",
+  ""currency"": ""GBP""
+  },
+  ""Meta"": {
+  ""custom_param_delivery_method"": ""{{DLV - delivery_method}}"",
+  ""value"": ""{{DLV - delivery_fee}}"",
+  ""currency"": ""GBP""
+  },
+  ""Supabase"": {
+  ""event_name"": ""add_shipping_info"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""delivery_method"": ""{{DLV - delivery_method}}"",
+  ""delivery_fee"": ""{{DLV - delivery_fee}}"",
+  ""postcode"": ""{{DLV - postcode}}""
+  }
+  }
+ }",
+add_payment_info,User enters payment details,add_payment_info,AddPaymentInfo,checkout:payment,payment_method,"{
+  ""GA4"": {
+  ""payment_type"": ""{{DLV - payment_method}}""
+  },
+  ""Meta"": {
+  ""custom_param_payment_method"": ""{{DLV - payment_method}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""add_payment_info"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""payment_method"": ""{{DLV - payment_method}}""
+  }
+  }
+ }",Do not send PII or card details.
+purchase,Completed order,purchase,Purchase,checkout:success,"transaction_id, value, currency, items, delivery_method, tax, discounts","{
+  ""GA4"": {
+  ""transaction_id"": ""{{DLV - transaction_id}}"",
+  ""value"": ""{{DLV - value}}"",
+  ""currency"": ""GBP"",
+  ""items"": ""{{DLV - items}}""
+  },
+  ""Meta"": {
+  ""event_id"": ""{{DLV - transaction_id}}"",
+  ""value"": ""{{DLV - value}}"",
+  ""currency"": ""GBP"",
+  ""contents"": ""{{DLV - items}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""purchase"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""transaction_id"": ""{{DLV - transaction_id}}"",
+  ""total_value"": ""{{DLV - value}}"",
+  ""items"": ""{{DLV - items}}"",
+  ""delivery_method"": ""{{DLV - delivery_method}}"",
+  ""tax"": ""{{DLV - tax}}"",
+  ""discounts"": ""{{DLV - discounts}}""
+  }
+  }
+ }",Nested 'items' array required.
+refund,Refund processed for an order,refund,Refund,order:refund,"transaction_id, value, currency, items","{
+  ""GA4"": {
+  ""transaction_id"": ""{{DLV - transaction_id}}"",
+  ""value"": ""{{DLV - value}}"",
+  ""currency"": ""GBP"",
+  ""items"": ""{{DLV - items}}""
+  },
+  ""Meta"": {
+  ""event_id"": ""{{DLV - transaction_id}}"",
+  ""value"": ""{{DLV - value}}"",
+  ""currency"": ""GBP"",
+  ""contents"": ""{{DLV - items}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""refund"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""transaction_id"": ""{{DLV - transaction_id}}"",
+  ""value"": ""{{DLV - value}}"",
+  ""items"": ""{{DLV - items}}""
+  }
+  }
+ }",
+session_start,New browsing session begins,session_start,PageView,,"session_id, page_url, referrer","{
+  ""GA4"": {
+  ""session_id"": ""{{DLV - session_id}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""Session Start""
+  },
+  ""Supabase"": {
+  ""event_name"": ""session_start"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""session_id"": ""{{DLV - session_id}}"",
+  ""page_url"": ""{{DLV - page_url}}"",
+  ""referrer"": ""{{DLV - referrer}}""
+  }
+  }
+ }",Fire once per session.
+utm_source_detected,UTM parameters detected and normalised,view_item_list,ViewContent,,"utm_source, utm_medium, utm_campaign, utm_term, utm_content","{
+  ""GA4"": {
+  ""item_list_name"": ""{{DLV - utm_campaign}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - utm_campaign}}"",
+  ""custom_param_source"": ""{{DLV - utm_source}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""utm_source_detected"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""utm_source"": ""{{DLV - utm_source}}"",
+  ""utm_medium"": ""{{DLV - utm_medium}}"",
+  ""utm_campaign"": ""{{DLV - utm_campaign}}"",
+  ""utm_term"": ""{{DLV - utm_term}}"",
+  ""utm_content"": ""{{DLV - utm_content}}""
+  }
+  }
+ }",Normalize source for OS attribution.
+scroll_depth,User scrolls past a threshold,scroll,ViewContent,,"percent_scrolled, page_url","{
+  ""GA4"": {
+  ""percent_scrolled"": ""{{DLV - percent_scrolled}}""
+  },
+  ""Meta"": {
+  ""custom_param_percent_scrolled"": ""{{DLV - percent_scrolled}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""scroll_depth"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""percent_scrolled"": ""{{DLV - percent_scrolled}}"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }","Use thresholds: 25, 50, 75, 90."
+time_on_page,User stays on page for given duration buckets,user_engagement,ViewContent,,"time_bucket, page_url","{
+  ""GA4"": {
+  ""engagement_time_msec"": ""{{DLV - engagement_time_msec}}""
+  },
+  ""Meta"": {
+  ""custom_param_time_bucket"": ""{{DLV - time_bucket}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""time_on_page"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""time_bucket"": ""{{DLV - time_bucket}}"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }","Buckets: 10s, 30s, 60s, 120s."
+link_click,"Outbound link click (socials, delivery apps)",click,ViewContent,,"link_text, destination_url","{
+  ""GA4"": {
+  ""link_text"": ""{{DLV - link_text}}"",
+  ""link_url"": ""{{DLV - destination_url}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""{{DLV - link_text}}"",
+  ""custom_param_url"": ""{{DLV - destination_url}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""link_click"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""link_text"": ""{{DLV - link_text}}"",
+  ""destination_url"": ""{{DLV - destination_url}}""
+  }
+  }
+ }","Include Instagram, X, TikTok, Deliveroo/UberEats/JustEat."
+data_sync_success,Successful Supabase sync confirmation,generate_lead,ViewContent,,"event_name, status","{
+  ""GA4"": {
+  ""event_name"": ""{{DLV - event_name}}""
+  },
+  ""Meta"": {
+  ""content_name"": ""data_sync""
+  },
+  ""Supabase"": {
+  ""event_name"": ""data_sync_success"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""status"": ""ok""
+  }
+  }
+ }",Internal heartbeat from OS.
+error_event,"Client-side error occurred (tracking, form, API)",exception,Error,,"error_type, message, page_url","{
+  ""GA4"": {
+  ""description"": ""{{DLV - message}}"",
+  ""fatal"": ""false""
+  },
+  ""Meta"": {
+  ""content_name"": ""error_event"",
+  ""custom_param_error_type"": ""{{DLV - error_type}}""
+  },
+  ""Supabase"": {
+  ""event_name"": ""error_event"",
+  ""context"": {
+  ""currency"": ""GBP""
+  },
+  ""properties"": {
+  ""error_type"": ""{{DLV - error_type}}"",
+  ""message"": ""{{DLV - message}}"",
+  ""page_url"": ""{{DLV - page_url}}""
+  }
+  }
+ }",Do not include PII.

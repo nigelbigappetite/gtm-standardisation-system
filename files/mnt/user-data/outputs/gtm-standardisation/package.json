@@ -1,0 +1,33 @@
+{
+  "name": "@bigappetite/gtm-standardisation",
+  "version": "1.0.0",
+  "description": "Unified event tracking system for Big Appetite Co. brands - GTM to Supabase pipeline",
+  "main": "automation/generateSystem.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "generate": "node automation/generateSystem.js",
+    "generate:legacy": "node automation/parseDictionary.js",
+    "test": "echo \"Run tests here\"",
+    "docs": "echo \"See docs/IMPLEMENTATION_GUIDE.md for full documentation\""
+  },
+  "keywords": [
+    "gtm",
+    "google-tag-manager",
+    "analytics",
+    "supabase",
+    "event-tracking",
+    "ga4",
+    "meta-pixel"
+  ],
+  "author": "Big Appetite Co.",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "papaparse": "^5.5.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
