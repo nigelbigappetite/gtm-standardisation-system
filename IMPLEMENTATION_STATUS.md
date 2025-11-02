@@ -60,7 +60,8 @@ These steps require manual intervention as they need account credentials and acc
 
 **Commands:**
 ```bash
-cd "/Users/nigel/Desktop/Big Appetite/BA/gtm standardisation"
+# Navigate to the project directory (wherever you cloned it)
+cd gtm-standardisation
 
 # Initialize Supabase (if not already done)
 supabase init
@@ -256,7 +257,7 @@ All documentation is ready:
 
 ```bash
 # Regenerate files (if you edit the dictionary)
-cd "/Users/nigel/Desktop/Big Appetite/BA/gtm standardisation"
+cd gtm-standardisation
 npm run generate
 
 # Check Supabase status (after linking)
